@@ -51,3 +51,5 @@
 ### (5) Tickets
 * A user (logged in or out) may access "tickets", a posting from another user who wants their story written with which contains story and payment information 
 * A logged in user may offer to accept a ticket, post a ticket, edit their own ticket, or delete their own ticket.
+* A logged in user may accept or decline someone's ticket offer. Which sends them a notification.
+* A logged in user may go into their profile and find their pending, active, and past tickets. 
