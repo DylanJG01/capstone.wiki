@@ -20,15 +20,19 @@
 
 
 ### (1) Stories 
-* A user (logged in or not) can go to the homepage and receive reccomended titles.
+* A user (logged in or not) can go to the homepage and receive recommended titles.
 * A user (logged in or not) can view free content such stories/chapters
-* A logged in user may leave a review to chapters they have access to.
 * A logged in user may publish a new story.
   *User will be prompted to fill out required data (story, description, ect)
 * A logged in user may edit (one of their) story details or chapter content
 * A logged in user may delete (one of their) stories or chapters.
 
-### (2) Reviews
+### (2) Chapters
+* Any user may access free chapters.
+* A logged in user may publish new chapters to stories they have already created. 
+* A logged in user may edit their current chapters. 
+* A logged in user may delete their chapters.
+### (3) Reviews
 * A user (logged in or not) can view reviews associated with story content
 * A logged in user may leave a review on a story chapter.
 * A logged in user may edit or delete that review.
@@ -36,7 +40,7 @@
 
 ### FUTURE FEATURES 
 
-### (3) Wallet/Orders
+### (4) Wallet/Orders
 * A logged in user may activate their wallet.
 * A logged in user may add coins to their wallet.
 * A logged in user may use coins in their wallet to purchase(order) locked content.
@@ -44,11 +48,11 @@
 * A logged in user can check their purchase history to see all unlocked content.
 * A logged in user can refund a purchase within twenty-four hours of purchase. 
 
-### (4) Direct Messages
+### (5) Direct Messages
 * A logged in user can send a direct, private message to another user.
 * A logged in user can check their own received messages
 
-### (5) Tickets
+### (6) Tickets
 * A user (logged in or out) may access "tickets", a posting from another user who wants their story written with which contains story and payment information 
 * A logged in user may offer to accept a ticket, post a ticket, edit their own ticket, or delete their own ticket.
 * A logged in user may accept or decline someone's ticket offer. Which sends them a notification.
