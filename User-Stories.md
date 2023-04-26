@@ -51,6 +51,14 @@
     * Clicking the settings icon will send me to "wordwraiths/myworks"
       * Where I see a list of my stories, which I can continue writing, read, or delete
 ***
+### Chapters
+* Upon going to '/wordwraiths/myworks/:storyId' and clicking "table of contents"
+  * I can see my chapters in a list
+  * I can edit or delete chapters in the list.
+  * I can post a new chapter by clicking the "new part" button
+* Upon going to 'wordwraiths/myworks/:storyId/:chapterId'
+  * I am presented with my chapter's content, which I can save by clicking the "save" button.
+***
 ### Reviews
 * Upon going to a chapter
  * I want to see the average rating of the chapter beneath its title.
